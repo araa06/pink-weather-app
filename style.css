@@ -1,0 +1,140 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(
+        135deg,
+        #ffe1ec,
+        #f9c5dc,
+        #fff0f5
+    );
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #9d5275;
+}
+
+.container {
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+}
+
+header {
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 32px;
+    color: #d65d91;
+}
+
+header p {
+    margin-top: 8px;
+    color: #ad7190;
+}
+
+.search-box {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 2px solid #f3b6d0;
+    border-radius: 15px;
+    outline: none;
+    background: #fffafd;
+    color: #9d5275;
+}
+
+button {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 15px;
+    background: #e98bb5;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #d96b9d;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+#message {
+    min-height: 24px;
+    margin-bottom: 12px;
+    font-size: 13px;
+}
+
+.weather-card {
+    background: rgba(255, 255, 255, 0.75);
+    padding: 30px 20px;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px #d889ad40;
+    border: 2px solid white;
+}
+
+#cityName {
+    font-size: 25px;
+}
+
+#weatherIcon {
+    font-size: 75px;
+    margin: 15px 0;
+}
+
+#temperature {
+    font-size: 55px;
+    color: #df78a5;
+}
+
+#description {
+    margin: 10px 0 25px;
+}
+
+.details {
+    display: flex;
+    gap: 12px;
+}
+
+.detail-box {
+    flex: 1;
+    padding: 15px 8px;
+    background: #fff0f6;
+    border-radius: 18px;
+}
+
+.detail-box span {
+    font-size: 25px;
+}
+
+.detail-box p {
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+.detail-box h3 {
+    color: #d65d91;
+}
+
+footer {
+    margin-top: 22px;
+    font-size: 13px;
+}

@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pink Weather 🎀</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>☁️ Pink Weather</h1>
+            <p>Your little weather companion ♡</p>
+        </header>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Masukkan nama kota..."
+            >
+            <button id="searchBtn">Search ♡</button>
+        </div>
+
+        <p id="message">Cari kota untuk melihat cuacanya 🌷</p>
+
+        <main class="weather-card">
+            <h2 id="cityName">Jakarta</h2>
+            <div id="weatherIcon">🌤️</div>
+            <h1 id="temperature">--°C</h1>
+            <p id="description">Weather condition</p>
+
+            <div class="details">
+                <div class="detail-box">
+                    <span>💧</span>
+                    <p>Humidity</p>
+                    <h3 id="humidity">--%</h3>
+                </div>
+
+                <div class="detail-box">
+                    <span>🌬️</span>
+                    <p>Wind Speed</p>
+                    <h3 id="wind">-- km/h</h3>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            Made by with Ara ♡ ♡
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
